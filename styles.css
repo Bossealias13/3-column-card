@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+:root {
+    --Or-500: hsl(31,77%, 52%);
+    --Cyan-800: hsl(184, 100%, 22%);
+    --Vert-950: hsl(179, 100%, 13%);
+    --blanc-transparent: hsl(0, 0%, 100%, 0.75);
+    --gris-100: hsl(0, 0%, 95%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: var(--gris-100);
+}
+main {
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    padding-block: 30px;
+    padding-inline: 10px;
+}
+.container {
+    max-width: 360px;
+    font-family: 'Lexend Deca', sans-serif;
+    color: var(--blanc-transparent);
+}
+p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+h2 {
+    font-size: 28px;
+    color: var(--gris-100);
+    font-family: 'Big Shoulders', sans-serif;
+}
+/* sections */
+.berlines-section {
+    background-color: var(--Or-500);
+    border-radius: 5px 5px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.suv-section {
+    background-color: var(--Cyan-800);
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.luxe-section {
+    background-color: var(--Vert-950);
+    border-radius: 0px 0px 5px 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.berlines-section, .suv-section, .luxe-section {
+    flex: 1;
+    padding: 1.375rem;
+}
+/* styles tous les bouttons */
+.btn {
+    width: 45%; 
+    white-space: nowrap;
+    text-align: center;
+    margin-top: auto;
+    padding: 10px; 
+    text-decoration: none;
+    border-radius: 20px;
+    background-color: var(--gris-100);
+    border: solid 2px transparent;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+/* styles footer */
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    color: hsl(228, 45%, 44%);
+    padding: 10px;
+}
+.attribution a { 
+    color: var(--Vert-950); 
+}
+
+/* bouton berlines */
+.berlines-section .btn {
+    color: var(--Or-500);
+}
+.berlines-section .btn:hover {
+    background-color: var(--Or-500);
+    border: solid 2px var(--blanc-transparent);
+    color: var(--blanc-transparent);
+}
+/* boutton suv */
+.suv-section .btn {
+    color: var(--Cyan-800);
+}
+.suv-section .btn:hover {
+    background-color: var(--Cyan-800);
+    border: solid 2px var(--blanc-transparent);
+    color: var(--blanc-transparent);
+}
+/* bouton luxe */
+.luxe-section .btn{
+    color: var(--Vert-950);
+} 
+.luxe-section .btn:hover {
+    background-color: var(--Vert-950);
+    border: solid 2px var(--blanc-transparent);
+    color: var(--blanc-transparent);
+}
+
+/* styles img section */
+.berlines-section img, .suv-section img, .luxe-section img {
+    width: 2.125rem;
+}
+
+@media (min-width: 820px) {
+    .container {
+        display: flex;
+        max-width: 780px;
+        padding-block: 15px;
+        padding-inline: 15px;
+        
+    }
+    .btn {
+        width: 65%;
+    }
+    .berlines-section {
+        border-radius: 5px 0px 0px 5px;
+    }
+    .luxe-section {
+        border-radius: 0px 5px 5px 0px;
+    }
+    
+}
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
